@@ -27,4 +27,3 @@ I'll link each repository here as it becomes ready to share.
 ## Get in touch
 
 - [LinkedIn](https://www.linkedin.com/in/jdfdoyley)
-- [jdfd.dev@icloud.com](mailto:jdfd.dev@icloud.com)
