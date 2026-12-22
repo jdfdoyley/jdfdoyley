@@ -13,8 +13,8 @@ I'll link each repository here as it becomes ready to share.
 
 | Area      | Tools                                                      |
 | --------- | ---------------------------------------------------------- |
-| Languages | C#, SQL, JavaScript, TypeScript, VB.NET, Python, HTML, CSS |
-| Front end | React, Tailwind CSS, Sass, Bootstrap                       |
+| Languages | C#, SQL, JavaScript, TypeScript, Python, HTML, CSS |
+| Front end | React, Tailwind CSS, Bootstrap                       |
 | Back end  | .NET, Node.js, Express.js, REST APIs                       |
 | Databases | PostgreSQL, SQL Server, MySQL                              |
 | Tools     | Git, Vercel, Netlify                                       |
